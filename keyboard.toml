@@ -47,7 +47,7 @@ esc  mute  vold  volu  mply  _  brid  briu  _  _  pscr  Home  End  ins  del     
 grv  1  2  3  4  5  6  7  8  9  0  mins  eql    bspc                                       _
 tab  Q  W  E  R  T  Y  U  I  O  P  [  ]  bsls  _                                           _
 caps  A  S  D  F  G  H  J  K  L  ;  '    Enter    _                                        _
-LShift  Z  X  C  V  B  N  M  ,  .  /    RShift           _               Up                _
+LShift  Z  X  C  V  B  N  M  ,  .  /    RShift                                  Up    _    _
 LCtrl  MO(1)  lwin  LAlt       Space            Space       RAlt  RCtrl  Right  Down  Left _
 """
 
